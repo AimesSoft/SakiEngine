@@ -38,6 +38,15 @@
 
 ---
 
+> [!TIP]
+> **新一代纯 Rust 视觉小说引擎 [SakiEngine2](https://github.com/AimesSoft/SakiEngine2) 现已开源发布**
+>
+> SakiEngine2 基于 **Rust + `wgpu`** 原生 GPU 渲染构建，零 Python / CEF / Flutter 运行时依赖；同时兼容 SakiEngine `.sks` 与 Ren'Py `.rpy` 双剧本格式，支持 **Windows、macOS、Linux** 桌面端与 **Web（WASM）** 导出，内置原生启动器与实时预览工作台，并支持 SakiEngine 一代及 Ren'Py 老存档迁移。
+>
+> 新项目推荐优先尝试 SakiEngine2；本仓库（SakiEngine 一代，Flutter / Dart + Rust）将继续作为一代项目参考与维护。
+>
+> 前往体验：[GitHub · AimesSoft/SakiEngine2](https://github.com/AimesSoft/SakiEngine2) · [官方网站](https://sakiengine.aimes-soft.com/)
+
 ## 项目介绍
 
 SakiEngine 是基于 **Flutter / Dart** 开发、面向高性能原生运行的开源视觉小说与 Galgame 引擎，支持 **Windows、macOS、Linux、Android、iOS 和 Web**。

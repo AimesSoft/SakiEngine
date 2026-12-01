@@ -38,6 +38,15 @@
 
 ---
 
+> [!TIP]
+> **[SakiEngine2](https://github.com/AimesSoft/SakiEngine2) — the next-generation pure Rust visual novel engine — is now open source**
+>
+> Built with **Rust and `wgpu`** for native GPU rendering with zero Python, CEF, or Flutter runtime dependencies, SakiEngine2 supports both SakiEngine `.sks` and Ren'Py `.rpy` scripts, exports to **Windows, macOS, Linux, and Web (WASM)**, includes a built-in native launcher and live preview workbench, and supports migrating legacy saves from SakiEngine 1 and Ren'Py.
+>
+> New projects are encouraged to try SakiEngine2 first. This repository (SakiEngine 1, Flutter / Dart + Rust) will continue to be maintained as a reference for first-generation projects.
+>
+> Explore more: [GitHub · AimesSoft/SakiEngine2](https://github.com/AimesSoft/SakiEngine2) · [Official website](https://sakiengine.aimes-soft.com/)
+
 ## Overview
 
 SakiEngine is an open-source visual novel engine built with **Flutter / Dart**, designed for high-performance native execution and supporting **Windows, macOS, Linux, Android, iOS and Web**.

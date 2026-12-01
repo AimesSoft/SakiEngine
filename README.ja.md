@@ -38,6 +38,15 @@
 
 ---
 
+> [!TIP]
+> **次世代の純 Rust 製ビジュアルノベルエンジン [SakiEngine2](https://github.com/AimesSoft/SakiEngine2) をオープンソース公開しました**
+>
+> SakiEngine2 は **Rust + `wgpu`** によるネイティブ GPU 描画を採用し、Python・CEF・Flutter のランタイム依存を排した次世代エンジンです。SakiEngine の `.sks` と Ren'Py の `.rpy` の両スクリプト形式に対応し、**Windows・macOS・Linux** デスクトップおよび **Web（WASM）** 出力、内蔵ネイティブランチャーとリアルタイムプレビュー・ワークベンチ、さらに初代 SakiEngine および Ren'Py の既存セーブデータの移行にも対応しています。
+>
+> 新規プロジェクトには SakiEngine2 の利用をおすすめします。本リポジトリ（初代 SakiEngine、Flutter / Dart + Rust）は、初代プロジェクト向けの参照・保守用として引き続き維持されます。
+>
+> 詳細はこちら：[GitHub · AimesSoft/SakiEngine2](https://github.com/AimesSoft/SakiEngine2) · [公式サイト](https://sakiengine.aimes-soft.com/)
+
 ## 概要
 
 SakiEngine は、高性能なネイティブ実行を目指して設計した **Flutter / Dart** 製のオープンソース・ビジュアルノベルエンジンです。**Windows、macOS、Linux、Android、iOS と Web** に対応しています。
